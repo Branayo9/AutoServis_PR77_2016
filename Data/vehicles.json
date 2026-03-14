@@ -1,0 +1,74 @@
+[
+  {
+    "ID": "4aaf73b5-fc76-435a-89bd-f1a6deb338b8",
+    "LicensePlate": "NS-123-KL",
+    "Brand": "Mercedes",
+    "Model": "Aclas",
+    "Type": 0,
+    "EstimatedServicePrice": 30000,
+    "IsServiced": true
+  },
+  {
+    "ID": "0b86dbbc-cc77-4d2f-9474-027b7fe5d470",
+    "LicensePlate": "PA-123-po",
+    "Brand": "Mercedes",
+    "Model": "Kombi",
+    "Type": 1,
+    "EstimatedServicePrice": 15000,
+    "IsServiced": true
+  },
+  {
+    "ID": "c16f6eee-fff8-4598-b4f8-4fdb43e68c3a",
+    "LicensePlate": "SU-123-we",
+    "Brand": "Fiat",
+    "Model": "Punto",
+    "Type": 0,
+    "EstimatedServicePrice": 10000,
+    "IsServiced": true
+  },
+  {
+    "ID": "ea485134-88f5-469a-b4dc-650fcbb9d817",
+    "LicensePlate": "NS-101-OK",
+    "Brand": "BMW",
+    "Model": "X5",
+    "Type": 0,
+    "EstimatedServicePrice": 25000,
+    "IsServiced": true
+  },
+  {
+    "ID": "8dbf8502-a6e9-4879-a5ab-ec715d71288e",
+    "LicensePlate": "BG-689-XS",
+    "Brand": "MAN",
+    "Model": "TGX",
+    "Type": 1,
+    "EstimatedServicePrice": 45000,
+    "IsServiced": false
+  },
+  {
+    "ID": "4240d810-dbd8-4653-9b42-b2beebae2fb4",
+    "LicensePlate": "PA-558-HJ",
+    "Brand": "Yamaha",
+    "Model": "R1",
+    "Type": 2,
+    "EstimatedServicePrice": 10000,
+    "IsServiced": false
+  },
+  {
+    "ID": "9a34fb04-ac90-4ed8-a262-016921a97763",
+    "LicensePlate": "SU-196-VJ",
+    "Brand": "Volkswagen",
+    "Model": "Golf",
+    "Type": 0,
+    "EstimatedServicePrice": 15000,
+    "IsServiced": false
+  },
+  {
+    "ID": "957461cf-d924-4df9-a2cf-9fdce35f6aaf",
+    "LicensePlate": "PA-194-BB",
+    "Brand": "Fiat",
+    "Model": "Grande Punto",
+    "Type": 0,
+    "EstimatedServicePrice": 25000,
+    "IsServiced": false
+  }
+]

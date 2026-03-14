@@ -1,0 +1,26 @@
+[
+  {
+    "ID": "b7a32c60-02f2-486c-8f15-5c55afa5c901",
+    "MechanicFullName": "Bojan Hanzlic",
+    "IssuedAt": "2026-03-13T17:02:50.4079653+01:00",
+    "TotalAmount": 27500.00
+  },
+  {
+    "ID": "3bb005bf-32b0-449c-a0e0-aa816a29fead",
+    "MechanicFullName": "Zoran Vukotic",
+    "IssuedAt": "2026-03-13T17:05:15.3004515+01:00",
+    "TotalAmount": 11000.00
+  },
+  {
+    "ID": "49111b94-1da6-4f07-ac5a-e41f745046d6",
+    "MechanicFullName": "Petar Mirkovic",
+    "IssuedAt": "2026-03-14T00:27:35.9062721+01:00",
+    "TotalAmount": 33000.00
+  },
+  {
+    "ID": "a8e455b5-f96f-41e7-83b8-b144dbb63f54",
+    "MechanicFullName": "Zoran Vukotic",
+    "IssuedAt": "2026-03-14T01:30:21.4212979+01:00",
+    "TotalAmount": 16500.00
+  }
+]

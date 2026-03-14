@@ -1,0 +1,82 @@
+﻿2026-03-13 00:33:14[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 15:23:59[INFO]Korisnik 'manager' uspesno ulogovan.
+2026-03-13 15:24:25[INFO]Vozilo NS-123-KL je uspesno dodato.
+2026-03-13 15:31:57[INFO]Korisnik 'manager' uspesno ulogovan.
+2026-03-13 15:32:38[INFO]Vozilo PA-123-po je uspesno dodato.
+2026-03-13 15:33:14[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 15:33:29[INFO]Servis za vozilo '0b86dbbc-cc77-4d2f-9474-027b7fe5d470' je uspesno zavrseno.
+2026-03-13 15:33:29[INFO]Racun izdat za vozilo 'PA-123-po'. Mehanicar: Petar Petrovic iznos: 16500.00.
+2026-03-13 15:35:35[INFO]Korisnik 'manager' uspesno ulogovan.
+2026-03-13 15:36:31[INFO]Korisnik 'manager' uspesno ulogovan.
+2026-03-13 15:37:55[INFO]Korisnik 'manager' uspesno ulogovan.
+2026-03-13 15:38:26[WARNING]Logovanje nije uspelo. Korisnik 'manager123' ne postoji!
+2026-03-13 15:38:37[INFO]Korisnik 'manager' uspesno ulogovan.
+2026-03-13 15:39:31[INFO]Korisnik 'manager' uspesno ulogovan.
+2026-03-13 15:40:39[INFO]Korisnik 'manager' uspesno ulogovan.
+2026-03-13 16:21:51[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:23:04[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:23:40[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:24:23[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:25:02[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:25:20[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:26:16[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:26:43[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:28:23[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:29:05[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:30:06[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:40:57[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:41:10[INFO]Korisnik 'manager' uspesno ulogovan.
+2026-03-13 16:41:34[INFO]Vozilo SU-123-we je uspesno dodato.
+2026-03-13 16:42:14[INFO]Korisnik 'mechanic' uspesno ulogovan.
+2026-03-13 16:42:22[INFO]Servis za vozilo 'c16f6eee-fff8-4598-b4f8-4fdb43e68c3a' je uspesno zavrseno.
+2026-03-13 16:42:22[INFO]Vozilo sa ID 'c16f6eee-fff8-4598-b4f8-4fdb43e68c3a' nije pronadjeno
+2026-03-13 16:42:22[INFO]Racun izdat za vozilo 'SU-123-we'. Mehanicar: Petar Petrovic iznos: 11000.00.
+2026-03-13 16:54:27[WARNING]Logovanje nije uspelo. Korisnik 'manafer2' ne postoji!
+2026-03-13 16:54:36[INFO]Korisnik 'manager2' uspesno ulogovan.
+2026-03-13 16:56:46[INFO]Vozilo NS-101-OK je uspesno dodato.
+2026-03-13 16:57:30[INFO]Vozilo BG-689-XS je uspesno dodato.
+2026-03-13 16:58:29[INFO]Vozilo PA-558-HJ je uspesno dodato.
+2026-03-13 16:59:08[INFO]Vozilo SU-196-VJ je uspesno dodato.
+2026-03-13 17:01:54[WARNING]Logovanje nije uspelo. Korisnik 'da' ne postoji!
+2026-03-13 17:02:22[INFO]Korisnik 'mechanic3' uspesno ulogovan.
+2026-03-13 17:02:50[INFO]Servis za vozilo 'ea485134-88f5-469a-b4dc-650fcbb9d817' je uspesno zavrseno.
+2026-03-13 17:02:50[INFO]Vozilo sa ID 'ea485134-88f5-469a-b4dc-650fcbb9d817' nije pronadjeno
+2026-03-13 17:02:50[INFO]Racun izdat za vozilo 'NS-101-OK'. Mehanicar: Bojan Hanzlic iznos: 27500.00.
+2026-03-13 17:04:35[INFO]Korisnik 'manager2' uspesno ulogovan.
+2026-03-13 17:05:05[INFO]Korisnik 'mechanic2' uspesno ulogovan.
+2026-03-13 17:05:15[INFO]Servis za vozilo 'c16f6eee-fff8-4598-b4f8-4fdb43e68c3a' je uspesno zavrseno.
+2026-03-13 17:05:15[INFO]Vozilo sa ID 'c16f6eee-fff8-4598-b4f8-4fdb43e68c3a' nije pronadjeno
+2026-03-13 17:05:15[INFO]Racun izdat za vozilo 'SU-123-we'. Mehanicar: Zoran Vukotic iznos: 11000.00.
+2026-03-13 17:05:36[INFO]Korisnik 'manager1' uspesno ulogovan.
+2026-03-13 17:08:31[INFO]Korisnik 'mechanic1' uspesno ulogovan.
+2026-03-13 17:08:43[ERROR]Vozilo sa ID '8dbf8502-a6e9-4879-a5ab-ec715d712800' nije pronadjeno
+2026-03-13 23:13:39[WARNING]Logovanje nije uspelo. Korisnik 'mechanic' ne postoji!
+2026-03-13 23:14:19[WARNING]Logovanje nije uspelo. Korisnik 'mechanic1 uneo pogresnu lozinku.'
+2026-03-13 23:17:28[INFO]Korisnik 'manager1' uspesno ulogovan.
+2026-03-13 23:18:26[INFO]Vozilo xx-111-qq je uspesno dodato.
+2026-03-13 23:19:02[INFO]Vozilo xx-888-ee je uspesno dodato.
+2026-03-13 23:19:18[INFO]Vozilo ww-899-rr je uspesno dodato.
+2026-03-13 23:20:02[WARNING]Vozilo 'efwefgw' nije dodato jer nema mesta.
+2026-03-13 23:26:29[WARNING]Logovanje nije uspelo. Korisnik 'mechanic1 uneo pogresnu lozinku.'
+2026-03-13 23:26:53[INFO]Korisnik 'mechanic1' uspesno ulogovan.
+2026-03-13 23:27:08[ERROR]Vozilo sa ID '0b86dbbc-cc77-4d2f-9474-027b7fe5d477' nije pronadjeno
+2026-03-13 23:39:18[INFO]Korisnik 'manager1' uspesno ulogovan.
+2026-03-13 23:39:30[WARNING]Vozilo 'dwdq' nije dodato jer nema mesta.
+2026-03-14 00:19:33[WARNING]Logovanje nije uspelo. Korisnik 'mechanic1 uneo pogresnu lozinku.'
+2026-03-14 00:26:53[WARNING]Logovanje nije uspelo. Korisnik 'mechnaic1' ne postoji!
+2026-03-14 00:27:02[INFO]Korisnik 'mechanic1' uspesno ulogovan.
+2026-03-14 00:27:35[INFO]Servis za vozilo '4aaf73b5-fc76-435a-89bd-f1a6deb338b8' je uspesno zavrseno.
+2026-03-14 00:27:35[INFO]Vozilo sa ID '4aaf73b5-fc76-435a-89bd-f1a6deb338b8' je pronadjeno
+2026-03-14 00:27:35[INFO]Racun izdat za vozilo 'NS-123-KL'. Mehanicar: Petar Mirkovic iznos: 33000.00.
+2026-03-14 00:27:39[INFO]Korisnik 'mechanic1' uspesno izlogovan.
+2026-03-14 00:28:07[INFO]Korisnik 'manager1' uspesno ulogovan.
+2026-03-14 00:28:36[INFO]Korisnik 'manager1' uspesno izlogovan.
+2026-03-14 01:11:01[INFO]Korisnik 'manager1' uspesno ulogovan.
+2026-03-14 01:29:59[INFO]Korisnik 'mechanic2' uspesno ulogovan.
+2026-03-14 01:30:21[INFO]Servis za vozilo '0b86dbbc-cc77-4d2f-9474-027b7fe5d470' je uspesno zavrseno.
+2026-03-14 01:30:21[INFO]Vozilo sa ID '0b86dbbc-cc77-4d2f-9474-027b7fe5d470' je pronadjeno
+2026-03-14 01:30:21[INFO]Racun izdat za vozilo 'PA-123-po'. Mehanicar: Zoran Vukotic iznos: 16500.00.
+2026-03-14 01:30:27[INFO]Korisnik 'mechanic2' uspesno izlogovan.
+2026-03-14 01:30:35[INFO]Korisnik 'manager2' uspesno ulogovan.
+2026-03-14 01:31:29[INFO]Vozilo PA-194-BB je uspesno dodato.
+2026-03-14 01:31:40[INFO]Korisnik 'manager2' uspesno izlogovan.

@@ -1,0 +1,42 @@
+[
+  {
+    "ID": "11111111-1111-1111-1111-111111111111",
+    "Username": "manager1",
+    "Password": "123",
+    "Name": "Marko",
+    "Surname": "Nikolic",
+    "Role": 0
+  },
+  {
+    "ID": "45631234-2054-7896-0101-229222420217",
+    "Username": "mechanic1",
+    "Password": "asd",
+    "Name": "Petar",
+    "Surname": "Mirkovic",
+    "Role": 1
+  },
+  {
+    "ID": "48926715-8423-0058-6330-108423953788",
+    "Username": "mechanic2",
+    "Password": "asd123",
+    "Name": "Zoran",
+    "Surname": "Vukotic",
+    "Role": 1
+  },
+  {
+    "ID": "89473300-5901-3744-4492-018249574236",
+    "Username": "manager2",
+    "Password": "qwe",
+    "Name": "Milica",
+    "Surname": "Stojanovic",
+    "Role": 0
+  },
+  {
+    "ID": "19041988-1904-1988-5823-463028117900",
+    "Username": "mechanic3",
+    "Password": "boj88",
+    "Name": "Bojan",
+    "Surname": "Hanzlic",
+    "Role": 1
+  }
+]
